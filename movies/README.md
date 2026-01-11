@@ -23,7 +23,17 @@ pip install -r requirements.txt
 pip3 install -r requirements.txt
 ```
 
-Die CSV-Dateien müssen im Ordner `movies/data` liegen. Falls keine Daten vorhanden sind, generiert das Import-Skript automatisch Beispieldaten.
+### Datensatz herunterladen
+
+Der Movies Dataset ist verfügbar unter:
+https://www.kaggle.com/datasets/rounakbanik/the-movies-dataset
+
+Benötigte Dateien im Ordner `movies/data/`:
+- `movies_metadata.csv`
+- `credits.csv`
+- `ratings.csv` (oder `ratings_small.csv` für schnelleren Import)
+- `keywords.csv`
+- `links.csv` (oder `links_small.csv`)
 
 ## 3. Redis über Docker starten
 
@@ -306,16 +316,3 @@ Redis eignet sich gut für einfache Empfehlungssysteme:
 - **Aggregationen**: AVG, COUNT etc. müssen in der Anwendung berechnet werden
 - **Speicher**: 45.000 Filme + 26 Mio. Ratings benötigen viel RAM
 - **Textsuche**: Keine native Volltextsuche (Redis Search Modul wäre nötig)
-
-## 10. Kaggle-Daten herunterladen (optional)
-
-Für die Verwendung der echten Daten:
-
-1. Download von https://www.kaggle.com/rounakbanik/the-movies-dataset
-2. Dataset herunterladen
-3. Folgende Dateien nach `movies/data/` entpacken:
-   - `movies_metadata.csv`
-   - `credits.csv`
-   - `ratings.csv` (oder `ratings_small.csv` für schnelleren Import)
-   - `keywords.csv`
-   - `links.csv` (oder `links_small.csv`)

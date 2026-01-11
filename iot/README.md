@@ -23,7 +23,12 @@ pip install -r requirements.txt
 pip3 install -r requirements.txt
 ```
 
-Die Datendatei `data.txt` muss im Ordner `iot/data` liegen. Falls keine Daten vorhanden sind, generiert das Import-Skript automatisch Beispieldaten.
+### Datensatz herunterladen
+
+Der Intel Berkeley Research Lab Sensor Dataset ist verfügbar unter:
+https://db.csail.mit.edu/labdata/labdata.html
+
+Die Datei `data.txt` sollte im Ordner `iot/data/` abgelegt werden.
 
 ## 3. Redis über Docker starten
 
