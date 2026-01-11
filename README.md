@@ -148,7 +148,7 @@ pipe.execute()
 | Social Media | 732 Posts | 0.3s | 2,183/s |
 | Movies | 25,694,485 Ratings | 607s (~10min) | 42,311/s |
 
----
+*Hinweis: Messungen erfolgten auf einem System mit Windows, 16 CPU-Kernen und 32 GB RAM.*
 
 ## 4. CRUD Operations & Queries
 
@@ -238,7 +238,7 @@ r.zrem("post:trending", "1")
 | SCARD (Count) | ~0.29 ms | ~3,400 ops/sec |
 | SMEMBERS (große Sets) | ~18 ms | ~53 ops/sec |
 
-*Hinweis: Messungen über Docker-Netzwerk auf Windows. Native Redis-Installationen erreichen höhere Werte.*
+*Hinweis: Messungen erfolgten auf einem System mit Windows, 16 CPU-Kernen und 32 GB RAM.*
 
 #### Skalierbarkeit
 
