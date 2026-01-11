@@ -23,7 +23,12 @@ pip install -r requirements.txt
 pip3 install -r requirements.txt
 ```
 
-Die CSV-Datei muss im Ordner `social_media/data` liegen.
+### Datensatz herunterladen
+
+Der Social Media Sentiment Analysis Dataset ist verfügbar unter:
+https://github.com/Rajbharaman/Social-Media-Sentiment-Data-Analysis
+
+Die Datei `sentimentdataset.csv` sollte im Ordner `social_media/data/` abgelegt werden.
 
 ## 3. Redis über Docker starten
 
@@ -276,13 +281,3 @@ Jeder Post wird in mehreren Indexes gespeichert für schnelle Abfragen:
 - **Komplexe Aggregationen**: Sentiment-Verteilung muss in der App berechnet werden
 - **Speicher**: Jeder Index belegt zusätzlichen RAM
 - **Keine Joins**: Beziehungen (z.B. Follower) müssen manuell modelliert werden
-
-## 10. Datensatz herunterladen (optional)
-
-Für die Verwendung der echten Daten:
-
-1. Download von https://github.com/Rajbharaman/Social-Media-Sentiment-Data-Analysis
-2. Datei `sentimentdataset.csv` herunterladen
-3. Datei in `social_media/data/` ablegen
-
-**Hinweis:** Die Spaltennamen im echten Datensatz können variieren. Das Import-Skript versucht verschiedene Varianten automatisch zu erkennen.

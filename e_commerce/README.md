@@ -23,7 +23,20 @@ pip install -r requirements.txt
 pip3 install -r requirements.txt
 ```
 
-Die CSV-Dateien müssen im Ordner `e_commerce/data` liegen.
+### Datensatz herunterladen
+
+Der Olist Brazilian E-Commerce Datensatz ist verfügbar unter:
+https://github.com/duygut/Brazilian_E-Commerce_Data_Analysis
+
+Benötigte Dateien im Ordner `e_commerce/data/`:
+- `olist_customers_dataset.csv`
+- `olist_orders_dataset.csv`
+- `olist_products_dataset.csv`
+- `olist_order_items_dataset.csv`
+- `olist_order_payments_dataset.csv`
+- `olist_order_reviews_dataset.csv`
+- `olist_sellers_dataset.csv`
+- `olist_geolocation_dataset.csv`
 
 ## 3. Redis über Docker starten
 
@@ -346,18 +359,3 @@ Jede Bestellung wird in mehreren Indexes gespeichert für schnelle Abfragen:
 - **Speicherverbrauch**: Jeder Index belegt zusätzlichen RAM
 - **Komplexe Aggregationen**: Durchschnitte, Summen über große Mengen müssen in der App berechnet werden
 - **Keine Volltextsuche**: Produktsuche erfordert Redis Search Modul
-
-## 10. Datensatz herunterladen
-
-Der Olist Brazilian E-Commerce Datensatz ist verfügbar unter:
-https://www.kaggle.com/datasets/olistbr/brazilian-ecommerce
-
-Benötigte Dateien im Ordner `e_commerce/data/`:
-- `olist_customers_dataset.csv`
-- `olist_orders_dataset.csv`
-- `olist_products_dataset.csv`
-- `olist_order_items_dataset.csv`
-- `olist_order_payments_dataset.csv`
-- `olist_order_reviews_dataset.csv`
-- `olist_sellers_dataset.csv`
-- `olist_geolocation_dataset.csv`

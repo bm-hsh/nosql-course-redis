@@ -10,6 +10,8 @@ import redis
 import time
 import json
 import os
+import platform
+import psutil
 
 r = redis.Redis(host="localhost", port=6379, db=0)
 
@@ -434,6 +436,29 @@ def benchmark_import_time():
 
 
 #############################################################
+# 7. System Information
+#############################################################
+
+def show_system_info():
+    """Display system and Redis configuration."""
+    print(f"\n{'='*70}")
+    print(f"  SYSTEM INFORMATION")
+    print(f"{'='*70}")
+
+    print(f"  OS:              {platform.system()} {platform.release()}")
+    print(f"  CPU:             {platform.processor()}")
+    print(f"  CPU Cores:       {psutil.cpu_count(logical=False)} physical, {psutil.cpu_count()} logical")
+    print(f"  RAM Total:       {psutil.virtual_memory().total / (1024**3):.1f} GB")
+    print(f"  RAM Available:   {psutil.virtual_memory().available / (1024**3):.1f} GB")
+    print(f"  Python Version:  {platform.python_version()}")
+
+    info = r.info()
+    print(f"  Redis Version:   {info['redis_version']}")
+    print(f"  Redis Mode:      {info['redis_mode']}")
+    print(f"  Used Memory:     {info['used_memory_human']}")
+
+
+#############################################################
 # Main
 #############################################################
 
@@ -451,6 +476,8 @@ if __name__ == "__main__":
         print("\n  [ERROR] Cannot connect to Redis. Is it running?")
         print("  Start with: docker compose up -d")
         exit(1)
+
+    show_system_info()
 
     # Check command line args
     if len(sys.argv) > 1 and sys.argv[1] == "--import":
