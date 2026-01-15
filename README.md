@@ -508,5 +508,3 @@ nosql-course-redis/
 - [Redis Documentation](https://redis.io/docs/)
 
 ---
-
-*NoSQL Course - Hochschule Hannover - Prof. Dr. Suat Can*
